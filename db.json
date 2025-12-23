@@ -1,0 +1,268 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Bhavik Dangar",
+      "email": "bhavik@example.com",
+      "role": "Admin",
+      "age": "21",
+      "city": "Rajkot"
+    },
+    {
+      "id": "5",
+      "name": "Neha Joshi",
+      "email": "neha.joshi@example.com",
+      "role": "Admin",
+      "age": 27,
+      "city": "Bhavnagar"
+    },
+    {
+      "id": "6",
+      "name": "Rohit Sharma",
+      "email": "rohit.sharma@example.com",
+      "role": "User",
+      "age": 30,
+      "city": "Jamnagar"
+    },
+    {
+      "id": "7",
+      "name": "Priya Desai",
+      "email": "priya.desai@example.com",
+      "role": "User",
+      "age": 21,
+      "city": "Rajkot"
+    },
+    {
+      "id": "8",
+      "name": "Vivek Parmar",
+      "email": "vivek.parmar@example.com",
+      "role": "Editor",
+      "age": "22",
+      "city": "Ahmedabad"
+    },
+    {
+      "id": "9",
+      "name": "Sneha Shah",
+      "email": "sneha.shah@example.com",
+      "role": "User",
+      "age": 28,
+      "city": "Surat"
+    },
+    {
+      "id": "10",
+      "name": "Jay Thakkar",
+      "email": "jay.thakkar@example.com",
+      "role": "User",
+      "age": 26,
+      "city": "Vadodara"
+    },
+    {
+      "id": "11",
+      "name": "Nisha Gohil",
+      "email": "nisha.gohil@example.com",
+      "role": "User",
+      "age": 22,
+      "city": "Rajkot"
+    },
+    {
+      "id": "12",
+      "name": "Hitesh Chavda",
+      "email": "hitesh.chavda@example.com",
+      "role": "Editor",
+      "age": 31,
+      "city": "Junagadh"
+    },
+    {
+      "id": "13",
+      "name": "Disha Patel",
+      "email": "disha.patel@example.com",
+      "role": "User",
+      "age": 23,
+      "city": "Anand"
+    },
+    {
+      "id": "14",
+      "name": "Ramesh Solanki",
+      "email": "ramesh.solanki@example.com",
+      "role": "Admin",
+      "age": 34,
+      "city": "Gandhinagar"
+    },
+    {
+      "id": "15",
+      "name": "Komal Rathod",
+      "email": "komal.rathod@example.com",
+      "role": "User",
+      "age": 27,
+      "city": "Jamnagar"
+    },
+    {
+      "id": "16",
+      "name": "Kushal Parmar",
+      "email": "kushal.parmar@example.com",
+      "role": "User",
+      "age": 25,
+      "city": "Bhavnagar"
+    },
+    {
+      "id": "17",
+      "name": "Rina Trivedi",
+      "email": "rina.trivedi@example.com",
+      "role": "Editor",
+      "age": 28,
+      "city": "Ahmedabad"
+    },
+    {
+      "id": "18",
+      "name": "Deep Joshi",
+      "email": "deep.joshi@example.com",
+      "role": "User",
+      "age": 22,
+      "city": "Surat"
+    },
+    {
+      "id": "19",
+      "name": "Anjali Patel",
+      "email": "anjali.patel@example.com",
+      "role": "User",
+      "age": 26,
+      "city": "Rajkot"
+    },
+    {
+      "id": "7be5",
+      "name": "Dangar Bhavik ",
+      "email": "bhavikahir1661@gmail.com",
+      "role": "ADMIN",
+      "age": "21",
+      "city": "Manekwada"
+    },
+    {
+      "id": "593d",
+      "name": "radhe group",
+      "email": "shreeraminteriors1@gmail.com",
+      "role": "data analytics",
+      "age": "22",
+      "city": "mirzapur"
+    },
+    {
+      "id": "0a56",
+      "name": "Dangar Bhavik ",
+      "email": "bhavikahir1661@gmail.com",
+      "role": "full stack developer",
+      "age": "21",
+      "city": "rajkot"
+    }
+  ],
+  "posts": [
+    {
+      "id": "1",
+      "title": "React Hooks Explained",
+      "authorId": 1,
+      "likes": 45
+    },
+    {
+      "id": "2",
+      "title": "Mastering JSON Server",
+      "authorId": 2,
+      "likes": 30
+    },
+    {
+      "id": "3",
+      "title": "Advanced CSS Grid",
+      "authorId": 3,
+      "likes": 55
+    },
+    {
+      "id": "4",
+      "title": "Intro to TypeScript",
+      "authorId": 4,
+      "likes": 22
+    },
+    {
+      "id": "5",
+      "title": "React CRUD Tutorial",
+      "authorId": 1,
+      "likes": 80
+    },
+    {
+      "id": "6",
+      "title": "Frontend Interview Prep",
+      "authorId": 5,
+      "likes": 47
+    },
+    {
+      "id": "7",
+      "title": "Debugging in Chrome DevTools",
+      "authorId": 8,
+      "likes": 18
+    },
+    {
+      "id": "8",
+      "title": "JavaScript Best Practices",
+      "authorId": 10,
+      "likes": 33
+    },
+    {
+      "id": "9",
+      "title": "Building APIs with Express",
+      "authorId": 14,
+      "likes": 52
+    },
+    {
+      "id": "10",
+      "title": "Clean Code Principles",
+      "authorId": 7,
+      "likes": 76
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "postId": 1,
+      "userId": 2,
+      "text": "Very helpful article!"
+    },
+    {
+      "id": "2",
+      "postId": 1,
+      "userId": 3,
+      "text": "Clear explanation on hooks!"
+    },
+    {
+      "id": "3",
+      "postId": 2,
+      "userId": 1,
+      "text": "Loved this JSON Server guide."
+    },
+    {
+      "id": "4",
+      "postId": 3,
+      "userId": 4,
+      "text": "CSS Grid finally makes sense!"
+    },
+    {
+      "id": "5",
+      "postId": 5,
+      "userId": 9,
+      "text": "This CRUD tutorial is amazing!"
+    },
+    {
+      "id": "6",
+      "postId": 6,
+      "userId": 10,
+      "text": "Nice preparation tips."
+    },
+    {
+      "id": "7",
+      "postId": 9,
+      "userId": 2,
+      "text": "I love building APIs!"
+    },
+    {
+      "id": "8",
+      "postId": 10,
+      "userId": 8,
+      "text": "Clean code saves lives!"
+    }
+  ]
+}
